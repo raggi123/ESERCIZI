@@ -1,0 +1,25 @@
+.text-field {
+	-fx-font-size:200%;
+}
+#totale {
+	-fx-font-size:150%;
+}
+#scontato {
+	-fx-font-size:150%;
+}
+#risultatototale {
+	-fx-font-size:150%;
+	-fx-font-weight:bold;
+	-fx-text-fill:green;
+}
+#risultatoscontato {
+	-fx-font-size:150%;
+	-fx-font-style:italic;
+	-fx-text-fill:red;
+}
+#calcola {
+	-fx-font-size:300%;
+	-fx-border-width:20;
+	-fx-border-color:purple;
+	
+}

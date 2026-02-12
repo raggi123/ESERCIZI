@@ -1,0 +1,20 @@
+#cminore {
+	-fx-text-fill:red;
+}
+#cmaggiore {
+	-fx-text-fill:green;
+}
+#ipotenusa {
+	-fx-text-fill:blue;
+	-fx-font-weight:bold;
+	
+}
+.text-field {
+	-fx-font-size:200%;
+
+}
+#buttonipotenusa {
+	-fx-border-width:30;
+	-fx-border-color:purple;
+
+}
